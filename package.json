@@ -1,0 +1,27 @@
+{
+  "name": "slo-validators",
+  "version": "1.0.0",
+  "description": "Offline validation of Slovenian identifiers: davčna številka, ID za DDV, EMŠO, matična številka and IBAN. Zero dependencies, browser and Node.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "files": ["src", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "slovenia", "slovenija", "validator", "validation",
+    "davcna-stevilka", "tax-number", "vat", "ddv",
+    "emso", "maticna-stevilka", "iban", "forms"
+  ],
+  "author": "Luka Zonik (https://lz-studio.si)",
+  "license": "MIT"
+}
