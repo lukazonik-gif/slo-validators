@@ -11,17 +11,40 @@
   },
   "main": "./src/index.js",
   "types": "./src/index.d.ts",
-  "files": ["src", "README.md", "LICENSE"],
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
   "sideEffects": false,
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "test": "node --test"
   },
   "keywords": [
-    "slovenia", "slovenija", "validator", "validation",
-    "davcna-stevilka", "tax-number", "vat", "ddv",
-    "emso", "maticna-stevilka", "iban", "forms"
+    "slovenia",
+    "slovenija",
+    "validator",
+    "validation",
+    "davcna-stevilka",
+    "tax-number",
+    "vat",
+    "ddv",
+    "emso",
+    "maticna-stevilka",
+    "iban",
+    "forms"
   ],
   "author": "Luka Zonik (https://lz-studio.si)",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lukazonik-gif/slo-validators.git"
+  },
+  "homepage": "https://github.com/lukazonik-gif/slo-validators#readme",
+  "bugs": {
+    "url": "https://github.com/lukazonik-gif/slo-validators/issues"
+  }
 }
